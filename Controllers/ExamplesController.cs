@@ -1,10 +1,10 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-using mvc_boilerplate.Models.ViewModels;
-using mvc_boilerplate.Services;
+using ask_isuzu.Models.ViewModels;
+using ask_isuzu.Services;
 using System.Text.Json;
 
-namespace mvc_boilerplate.Controllers
+namespace ask_isuzu.Controllers
 {
     /// <summary>
     /// Hosts reference sample pages (shared components, etc.) so they are

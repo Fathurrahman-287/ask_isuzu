@@ -1,9 +1,9 @@
 using System.Text.Json;
 using Microsoft.Extensions.Caching.Memory;
-using mvc_boilerplate.Models;
-using mvc_boilerplate.Models.UI;
+using ask_isuzu.Models;
+using ask_isuzu.Models.UI;
 
-namespace mvc_boilerplate.Services
+namespace ask_isuzu.Services
 {
     public interface IStaffHubAuthInfoService
     {

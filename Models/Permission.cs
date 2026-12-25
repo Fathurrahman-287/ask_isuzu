@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace mvc_boilerplate.Models
+namespace ask_isuzu.Models
 {
     public class Permission
     {

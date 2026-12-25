@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace mvc_boilerplate.Models.ViewModels
+namespace ask_isuzu.Models.ViewModels
 {
     /// <summary>
     /// Sample ViewModel backing the CalendarSample view (daily / weekly / monthly),

@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace mvc_boilerplate.Models.UI
+namespace ask_isuzu.Models.UI
 {
     /// <summary>
     /// Model for the StaffSelector ViewComponent.

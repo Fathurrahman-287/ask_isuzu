@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace mvc_boilerplate.Models
+namespace ask_isuzu.Models
 {
     public class Module
     {

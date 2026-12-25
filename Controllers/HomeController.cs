@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.Mvc;
-using mvc_boilerplate.Models.ViewModels;
+using ask_isuzu.Models.ViewModels;
 using System.Diagnostics;
 using Microsoft.AspNetCore.Diagnostics;
 
-namespace mvc_boilerplate.Controllers
+namespace ask_isuzu.Controllers
 {
     public class HomeController : Controller
     {

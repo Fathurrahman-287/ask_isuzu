@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.RegularExpressions;
 
-namespace mvc_boilerplate.Models.ViewModels
+namespace ask_isuzu.Models.ViewModels
 {
     public class StrongPasswordAttribute : ValidationAttribute
     {

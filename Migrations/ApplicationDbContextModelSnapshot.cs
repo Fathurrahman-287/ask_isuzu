@@ -4,11 +4,11 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using mvc_boilerplate.Data;
+using ask_isuzu.Data;
 
 #nullable disable
 
-namespace mvc_boilerplate.Migrations
+namespace ask_isuzu.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
     partial class ApplicationDbContextModelSnapshot : ModelSnapshot
@@ -22,7 +22,7 @@ namespace mvc_boilerplate.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("mvc_boilerplate.Models.Module", b =>
+            modelBuilder.Entity("ask_isuzu.Models.Module", b =>
                 {
                     b.Property<int>("ModuleId")
                         .ValueGeneratedOnAdd()
@@ -61,7 +61,7 @@ namespace mvc_boilerplate.Migrations
                     b.ToTable("Modules");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.Permission", b =>
+            modelBuilder.Entity("ask_isuzu.Models.Permission", b =>
                 {
                     b.Property<int>("PermissionId")
                         .ValueGeneratedOnAdd()
@@ -105,7 +105,7 @@ namespace mvc_boilerplate.Migrations
                     b.ToTable("Permissions");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.Role", b =>
+            modelBuilder.Entity("ask_isuzu.Models.Role", b =>
                 {
                     b.Property<int>("RoleId")
                         .ValueGeneratedOnAdd()
@@ -142,7 +142,7 @@ namespace mvc_boilerplate.Migrations
                     b.ToTable("Roles");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.RolePermission", b =>
+            modelBuilder.Entity("ask_isuzu.Models.RolePermission", b =>
                 {
                     b.Property<int>("RoleId")
                         .HasColumnType("int")
@@ -173,7 +173,7 @@ namespace mvc_boilerplate.Migrations
                     b.ToTable("RolePermissions");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.UserAccount", b =>
+            modelBuilder.Entity("ask_isuzu.Models.UserAccount", b =>
                 {
                     b.Property<string>("UserAccountId")
                         .HasMaxLength(20)
@@ -230,9 +230,9 @@ namespace mvc_boilerplate.Migrations
                     b.ToTable("UserAccounts");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.Permission", b =>
+            modelBuilder.Entity("ask_isuzu.Models.Permission", b =>
                 {
-                    b.HasOne("mvc_boilerplate.Models.Module", "Module")
+                    b.HasOne("ask_isuzu.Models.Module", "Module")
                         .WithMany("Permissions")
                         .HasForeignKey("ModuleId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -241,15 +241,15 @@ namespace mvc_boilerplate.Migrations
                     b.Navigation("Module");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.RolePermission", b =>
+            modelBuilder.Entity("ask_isuzu.Models.RolePermission", b =>
                 {
-                    b.HasOne("mvc_boilerplate.Models.Permission", "Permission")
+                    b.HasOne("ask_isuzu.Models.Permission", "Permission")
                         .WithMany()
                         .HasForeignKey("PermissionId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("mvc_boilerplate.Models.Role", "Role")
+                    b.HasOne("ask_isuzu.Models.Role", "Role")
                         .WithMany("RolePermissions")
                         .HasForeignKey("RoleId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -260,9 +260,9 @@ namespace mvc_boilerplate.Migrations
                     b.Navigation("Role");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.UserAccount", b =>
+            modelBuilder.Entity("ask_isuzu.Models.UserAccount", b =>
                 {
-                    b.HasOne("mvc_boilerplate.Models.Role", "Role")
+                    b.HasOne("ask_isuzu.Models.Role", "Role")
                         .WithMany("Users")
                         .HasForeignKey("RoleId")
                         .OnDelete(DeleteBehavior.Restrict)
@@ -271,12 +271,12 @@ namespace mvc_boilerplate.Migrations
                     b.Navigation("Role");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.Module", b =>
+            modelBuilder.Entity("ask_isuzu.Models.Module", b =>
                 {
                     b.Navigation("Permissions");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.Role", b =>
+            modelBuilder.Entity("ask_isuzu.Models.Role", b =>
                 {
                     b.Navigation("RolePermissions");
 

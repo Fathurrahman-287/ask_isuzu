@@ -2,9 +2,9 @@
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
-using mvc_boilerplate.Authorization;
-using mvc_boilerplate.Data;
-using mvc_boilerplate.Services;
+using ask_isuzu.Authorization;
+using ask_isuzu.Data;
+using ask_isuzu.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 

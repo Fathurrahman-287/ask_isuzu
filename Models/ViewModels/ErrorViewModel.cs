@@ -1,4 +1,4 @@
-namespace mvc_boilerplate.Models.ViewModels
+namespace ask_isuzu.Models.ViewModels
 {
     public class ErrorViewModel
     {

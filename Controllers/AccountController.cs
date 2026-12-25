@@ -7,16 +7,16 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
-using mvc_boilerplate.Data;
-using mvc_boilerplate.Models;
-using mvc_boilerplate.Models.Dto;
-using mvc_boilerplate.Models.Session;
-using mvc_boilerplate.Models.UI;
-using mvc_boilerplate.Services;
-using mvc_boilerplate.Models.ViewModels;
+using ask_isuzu.Data;
+using ask_isuzu.Models;
+using ask_isuzu.Models.Dto;
+using ask_isuzu.Models.Session;
+using ask_isuzu.Models.UI;
+using ask_isuzu.Services;
+using ask_isuzu.Models.ViewModels;
 using System.Security.Claims;
 
-namespace mvc_boilerplate.Controllers
+namespace ask_isuzu.Controllers
 {
     public class AccountController : Controller
     {
@@ -344,7 +344,7 @@ namespace mvc_boilerplate.Controllers
             // junction table (RoleId + PermissionId) and project each to the
             // "{ModuleName}.{PermissionName}" claim value used across the app
             // (matches ClaimValue built in RolePermissionController). This is
-            // the bridge between mvc_boilerplate's junction-table storage and
+            // the bridge between ask_isuzu's junction-table storage and
             // ckd_tracing-style User.HasClaim("Permission", ...) checks in views.
             var permissionClaimValues = await _db.RolePermissions
                 .AsNoTracking()

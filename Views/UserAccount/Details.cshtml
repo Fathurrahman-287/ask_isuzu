@@ -1,6 +1,6 @@
-@model mvc_boilerplate.Models.UserAccount
+@model ask_isuzu.Models.UserAccount
 @using Microsoft.EntityFrameworkCore
-@using mvc_boilerplate.Models.Dto
+@using ask_isuzu.Models.Dto
 
 @{
     ViewData["Title"] = "User Account Details";
@@ -15,7 +15,7 @@
     // Build permission groups from the eager-loaded Role → RolePermissions → Permission → Module chain
     var rolePermissions = Model?.Role?.RolePermissions?
         .Where(rp => rp.Permission != null)
-        .ToList() ?? new List<mvc_boilerplate.Models.RolePermission>();
+        .ToList() ?? new List<ask_isuzu.Models.RolePermission>();
 
     var permissionsByModule = rolePermissions
         .Select(rp => new

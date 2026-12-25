@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
-using mvc_boilerplate.Models;
-using mvc_boilerplate.Models.UI;
+using ask_isuzu.Models;
+using ask_isuzu.Models.UI;
 
-namespace mvc_boilerplate.ViewComponents
+namespace ask_isuzu.ViewComponents
 {
     public class PaginationViewComponent : ViewComponent
     {

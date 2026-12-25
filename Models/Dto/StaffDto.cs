@@ -1,4 +1,4 @@
-namespace mvc_boilerplate.Models.Dto
+namespace ask_isuzu.Models.Dto
 {
     /// <summary>
     /// Data Transfer Object for Staff response from StaffHub API

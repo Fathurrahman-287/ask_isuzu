@@ -2,14 +2,14 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using mvc_boilerplate.Data;
-using mvc_boilerplate.Models;
-using mvc_boilerplate.Models.Dto;
-using mvc_boilerplate.Models.UI;
-using mvc_boilerplate.Models.ViewModels;
-using mvc_boilerplate.Services;
+using ask_isuzu.Data;
+using ask_isuzu.Models;
+using ask_isuzu.Models.Dto;
+using ask_isuzu.Models.UI;
+using ask_isuzu.Models.ViewModels;
+using ask_isuzu.Services;
 
-namespace mvc_boilerplate.Controllers
+namespace ask_isuzu.Controllers
 {
     [Authorize]
     public class UserAccountController : BaseController

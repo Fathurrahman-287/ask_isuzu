@@ -1,12 +1,12 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using mvc_boilerplate.Data;
-using mvc_boilerplate.Models;
-using mvc_boilerplate.Models.Dto;
-using mvc_boilerplate.Models.UI;
+using ask_isuzu.Data;
+using ask_isuzu.Models;
+using ask_isuzu.Models.Dto;
+using ask_isuzu.Models.UI;
 
-namespace mvc_boilerplate.Controllers
+namespace ask_isuzu.Controllers
 {
     /// <summary>
     /// Role &amp; permission management endpoints for the single-page

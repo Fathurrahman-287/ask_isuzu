@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using mvc_boilerplate.Models;
+using ask_isuzu.Models;
 
-namespace mvc_boilerplate.Data
+namespace ask_isuzu.Data
 {
     public static class SeedData
     {

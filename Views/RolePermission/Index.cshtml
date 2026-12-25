@@ -1,7 +1,7 @@
-@model mvc_boilerplate.Models.UI.PaginatedList<mvc_boilerplate.Models.Dto.RoleListDto>
-@using mvc_boilerplate.Models.Dto
-@using mvc_boilerplate.Models.UI
-@using mvc_boilerplate.Models
+@model ask_isuzu.Models.UI.PaginatedList<ask_isuzu.Models.Dto.RoleListDto>
+@using ask_isuzu.Models.Dto
+@using ask_isuzu.Models.UI
+@using ask_isuzu.Models
 
 @{
     ViewData["Title"] = "Role & Permission Management";
@@ -149,7 +149,7 @@
                         </thead>
                         <tbody class="divide-y divide-gray-100 dark:divide-gray-800">
                             @{
-                                var currentPaginationInfo = ViewBag.PaginationInfo as mvc_boilerplate.Models.UI.PaginationInfo;
+                                var currentPaginationInfo = ViewBag.PaginationInfo as ask_isuzu.Models.UI.PaginationInfo;
                                 int rowNumber = currentPaginationInfo != null ?
                                     ((currentPaginationInfo.CurrentPage - 1) * currentPaginationInfo.PageSize) : 0;
                             }
@@ -251,7 +251,7 @@
     <partial name="_DetailDrawer" />
 
     <!-- Delete Confirmation Modal -->
-    @await Component.InvokeAsync("DeleteModal", new mvc_boilerplate.Models.DeleteModalViewModel
+    @await Component.InvokeAsync("DeleteModal", new ask_isuzu.Models.DeleteModalViewModel
     {
         ModalId = "deleteRoleModal",
         FormId = "deleteRoleForm",

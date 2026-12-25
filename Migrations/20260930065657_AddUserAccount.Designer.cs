@@ -5,11 +5,11 @@ using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using mvc_boilerplate.Data;
+using ask_isuzu.Data;
 
 #nullable disable
 
-namespace mvc_boilerplate.Migrations
+namespace ask_isuzu.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
     [Migration("20260930065657_AddUserAccount")]
@@ -25,7 +25,7 @@ namespace mvc_boilerplate.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("mvc_boilerplate.Models.Role", b =>
+            modelBuilder.Entity("ask_isuzu.Models.Role", b =>
                 {
                     b.Property<int>("RoleId")
                         .ValueGeneratedOnAdd()
@@ -64,7 +64,7 @@ namespace mvc_boilerplate.Migrations
                     b.ToTable("Roles");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.UserAccount", b =>
+            modelBuilder.Entity("ask_isuzu.Models.UserAccount", b =>
                 {
                     b.Property<string>("UserAccountId")
                         .HasMaxLength(20)
@@ -112,9 +112,9 @@ namespace mvc_boilerplate.Migrations
                     b.ToTable("UserAccounts");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.UserAccount", b =>
+            modelBuilder.Entity("ask_isuzu.Models.UserAccount", b =>
                 {
-                    b.HasOne("mvc_boilerplate.Models.Role", "Role")
+                    b.HasOne("ask_isuzu.Models.Role", "Role")
                         .WithMany("Users")
                         .HasForeignKey("RoleId")
                         .OnDelete(DeleteBehavior.Cascade)
@@ -123,7 +123,7 @@ namespace mvc_boilerplate.Migrations
                     b.Navigation("Role");
                 });
 
-            modelBuilder.Entity("mvc_boilerplate.Models.Role", b =>
+            modelBuilder.Entity("ask_isuzu.Models.Role", b =>
                 {
                     b.Navigation("Users");
                 });

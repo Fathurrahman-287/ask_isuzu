@@ -1,4 +1,4 @@
-namespace mvc_boilerplate.Models
+namespace ask_isuzu.Models
 {
     /// <summary>
     /// ViewModel for the shared DeleteModal component

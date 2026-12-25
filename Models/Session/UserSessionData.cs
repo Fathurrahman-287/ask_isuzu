@@ -1,4 +1,4 @@
-namespace mvc_boilerplate.Models.Session
+namespace ask_isuzu.Models.Session
 {
     /// <summary>
     /// User session data model for storing current user information from StaffHub

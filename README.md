@@ -1,4 +1,4 @@
-# mvc_boilerplate
+# ask_isuzu
 
 An ASP.NET Core MVC boilerplate for internal web applications, featuring cookie-based authentication, Active Directory integration, StaffHub API connectivity, role-based access control (RBAC), and a Tailwind CSS + Alpine.js frontend.
 
@@ -30,8 +30,8 @@ An ASP.NET Core MVC boilerplate for internal web applications, featuring cookie-
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/rohayamnx/mvc_boilerplate.git
-cd mvc_boilerplate
+git clone https://github.com/rohayamnx/ask_isuzu.git
+cd ask_isuzu
 ```
 
 ### 2. Configure app settings
@@ -46,9 +46,9 @@ Then edit `appsettings.Development.json` and set at minimum the database connect
 
 ```json
 {
-  "ProjectName": "mvc_boilerplate",
+  "ProjectName": "ask_isuzu",
   "ConnectionStrings": {
-    "DefaultConnection": "Server=<YOUR_SERVER>;Database=mvc_boilerplate;Trusted_Connection=True;TrustServerCertificate=True;Integrated Security=True;MultipleActiveResultSets=true"
+    "DefaultConnection": "Server=<YOUR_SERVER>;Database=ask_isuzu;Trusted_Connection=True;TrustServerCertificate=True;Integrated Security=True;MultipleActiveResultSets=true"
   },
   "App": {
     "BaseUrl": "https://localhost:8101"
@@ -86,7 +86,7 @@ Then edit `appsettings.Development.json` and set at minimum the database connect
 dotnet restore
 ```
 
-This restores all NuGet dependencies (EF Core SQL Server, EF Core Tools, Active Directory LDAP, etc.) listed in `mvc_boilerplate.csproj`.
+This restores all NuGet dependencies (EF Core SQL Server, EF Core Tools, Active Directory LDAP, etc.) listed in `ask_isuzu.csproj`.
 
 > **Prerequisite:** Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download). The project pins `10.0.401` via `global.json` (rolls forward to the latest 10.0.x feature band).
 
@@ -151,7 +151,7 @@ The app starts at `https://localhost:8101` (or whatever port is configured).
 ## Project Structure
 
 ```
-mvc_boilerplate/
+ask_isuzu/
 ├── Controllers/            # MVC controllers
 │   ├── AccountController       # Login, logout, Azure AD sign-in
 │   ├── DashboardController     # Main dashboard

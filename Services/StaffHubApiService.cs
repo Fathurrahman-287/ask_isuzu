@@ -1,8 +1,8 @@
 using System.Text.Json;
 using Microsoft.Extensions.Caching.Memory;
-using mvc_boilerplate.Models.Dto;
+using ask_isuzu.Models.Dto;
 
-namespace mvc_boilerplate.Services
+namespace ask_isuzu.Services
 {
     public interface IStaffHubApiService
     {

@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace mvc_boilerplate.Migrations
+namespace ask_isuzu.Migrations
 {
     /// <inheritdoc />
     public partial class AddRolePermissionModulePermission : Migration

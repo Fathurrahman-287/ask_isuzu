@@ -1,5 +1,5 @@
 /**
- * Reusable Staff Selector JavaScript (mvc_boilerplate sample)
+ * Reusable Staff Selector JavaScript (ask_isuzu sample)
  *
  * Adapted from iform_hra's staff-selector.js. Reads staff data from a
  * server-rendered inline JSON block (id="staffSelectorInlineData") — no

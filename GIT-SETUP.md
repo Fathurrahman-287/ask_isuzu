@@ -1,6 +1,6 @@
 # Git Setup & Push Guide
 
-This guide walks you through pushing the `mvc_boilerplate` project to GitHub.
+This guide walks you through pushing the `ask_isuzu` project to GitHub.
 
 ---
 
@@ -84,7 +84,7 @@ git commit -m "Initial commit"
 ## Step 5 — Create a Repository on GitHub
 
 1. Go to [github.com/new](https://github.com/new)
-2. Enter a repository name (e.g. `mvc_boilerplate`)
+2. Enter a repository name (e.g. `ask_isuzu`)
 3. Set visibility:
    - **Public** — anyone can see it
    - **Private** — only you and collaborators
@@ -101,10 +101,10 @@ git commit -m "Initial commit"
 
 ### Option A — HTTPS (easiest for beginners)
 
-Copy the URL from GitHub (looks like `https://github.com/YOUR-USERNAME/mvc_boilerplate.git`):
+Copy the URL from GitHub (looks like `https://github.com/YOUR-USERNAME/ask_isuzu.git`):
 
 ```powershell
-git remote add origin https://github.com/YOUR-USERNAME/mvc_boilerplate.git
+git remote add origin https://github.com/YOUR-USERNAME/ask_isuzu.git
 git branch -M main
 git push -u origin main
 ```
@@ -133,7 +133,7 @@ Add the public key to GitHub:
 
 Then link and push:
 ```powershell
-git remote add origin git@github.com:YOUR-USERNAME/mvc_boilerplate.git
+git remote add origin git@github.com:YOUR-USERNAME/ask_isuzu.git
 git branch -M main
 git push -u origin main
 ```
@@ -169,7 +169,7 @@ git push -u origin main
 
 ### "fatal: remote origin already exists"
 ```powershell
-git remote set-url origin https://github.com/YOUR-USERNAME/mvc_boilerplate.git
+git remote set-url origin https://github.com/YOUR-USERNAME/ask_isuzu.git
 ```
 
 ### "Updates were rejected because the remote contains work"
@@ -189,7 +189,7 @@ git push
 ### Authentication fails over HTTPS
 Use a **Personal Access Token** instead of your password, or switch to SSH:
 ```powershell
-git remote set-url origin git@github.com:YOUR-USERNAME/mvc_boilerplate.git
+git remote set-url origin git@github.com:YOUR-USERNAME/ask_isuzu.git
 ```
 
 ---

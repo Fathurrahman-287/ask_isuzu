@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
-using mvc_boilerplate.Models.UI;
+using ask_isuzu.Models.UI;
 
-namespace mvc_boilerplate.ViewComponents
+namespace ask_isuzu.ViewComponents
 {
     /// <summary>
     /// Reusable staff selector component with search functionality.

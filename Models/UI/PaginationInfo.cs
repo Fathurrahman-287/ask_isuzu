@@ -1,4 +1,4 @@
-namespace mvc_boilerplate.Models.UI
+namespace ask_isuzu.Models.UI
 {
     public class PaginationInfo
     {

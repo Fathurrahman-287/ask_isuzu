@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
-using mvc_boilerplate.Models;
+using ask_isuzu.Models;
 
-namespace mvc_boilerplate.ViewComponents
+namespace ask_isuzu.ViewComponents
 {
     /// <summary>
     /// ViewComponent for rendering a reusable delete confirmation modal.

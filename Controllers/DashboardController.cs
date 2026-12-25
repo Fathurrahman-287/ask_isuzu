@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
-namespace mvc_boilerplate.Controllers
+namespace ask_isuzu.Controllers
 {
     [Authorize]
     public class DashboardController : Controller

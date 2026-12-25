@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace mvc_boilerplate.ViewComponents
+namespace ask_isuzu.ViewComponents
 {
     /// <summary>
     /// ViewComponent for rendering the shared global notification (toast) system.

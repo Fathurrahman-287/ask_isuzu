@@ -1,8 +1,8 @@
-using mvc_boilerplate.Models;
-using mvc_boilerplate.Models.UI;
+using ask_isuzu.Models;
+using ask_isuzu.Models.UI;
 using Microsoft.AspNetCore.Mvc;
 
-namespace mvc_boilerplate.Extensions
+namespace ask_isuzu.Extensions
 {
     public static class PaginationExtensions
     {

@@ -1,9 +1,9 @@
 using System.DirectoryServices.AccountManagement;
 using Microsoft.Extensions.Logging;
-using mvc_boilerplate.Models;
-using mvc_boilerplate.Models.UI;
+using ask_isuzu.Models;
+using ask_isuzu.Models.UI;
 
-namespace mvc_boilerplate.Services
+namespace ask_isuzu.Services
 {
     public interface IADAuthenticationService
     {
