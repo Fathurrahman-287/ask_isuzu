@@ -10,15 +10,8 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
-//nanti buka semula yg bawah ni (line 14) dan delete yg line 15.
-// var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
-var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
-
-if (!string.IsNullOrEmpty(connectionString))
-{
-    builder.Services.AddDbContext<ApplicationDbContext>(options =>
-        options.UseSqlServer(connectionString));
-}
+//nanti buka semula yg bawah ni (line 14) dan delete yg line 15. buka jugak line 114 (await)
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(connectionString));
 
@@ -111,6 +104,6 @@ app.MapControllerRoute(
     .WithStaticAssets();
 
 // Seed default data
-// await SeedData.InitializeAsync(app.Services);
+await SeedData.InitializeAsync(app.Services);
 
 app.Run();
